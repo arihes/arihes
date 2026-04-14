@@ -33,7 +33,7 @@ Atualmente construindo um portfólio público com projetos reais.
 - **Python** — Pandas, EDA, automação (em desenvolvimento)
 
 ### 📂 Projetos em destaque
-*(em breve — projetos sendo construídos)*
+*(em breve — projetos sendo construídos [portfólio em construção])*
 
 ### 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/ariel-henrique-silva/) · arielhenrique@hotmail.com
